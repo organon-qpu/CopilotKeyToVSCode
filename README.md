@@ -286,7 +286,7 @@ Se queres que o script funcione automaticamente cada vez que iniciares sessom no
 
 1. Prime `Win + R` para abrir a janela Executar.
 2. Escreve `shell:startup` e prime Enter.
-3. Abrir-se-á o cartafol de início do Windows.
+3. Abrirá-se o cartafol de início do Windows.
 4. Copia `lanzador.vbs` nesse cartafol.
 
 A partir do seguinte início de sessom, o lançador executará automaticamente o script de PowerShell em segundo plano.
@@ -316,6 +316,7 @@ Recomenda-se rever o código-fonte antes de o executar.
 ## Licença
 
 Este projeto está sob a licença MIT. Consulta o ficheiro LICENSE para mais informaçom.
+Este projecto distribue-se tal qual, sem garantías. Usa-o baixo tua própria responsabilidade.
 </details>
 
 
