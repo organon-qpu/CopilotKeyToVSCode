@@ -29,7 +29,31 @@ The required files are:
 - `CopilotToVSCode.ps1`
 - `lanzador.vbs` (the VBS launcher)
 
-Make sure both files are in the same folder and that the launcher points to the correct location of the PowerShell script.
+#### Configure the VBS launcher
+
+Before running the launcher, you must update the path to the PowerShell script.
+
+1. Right-click `lanzador.vbs` and select **Edit**.
+2. Find the following line:
+
+   ```vbscript
+   WshShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File ""The path of your CopilotToVSCode.ps1""", 0, False
+   ```
+
+3. Replace `The path of your CopilotToVSCode.ps1` with the full path to your `CopilotToVSCode.ps1` file.
+
+For example, if you placed the project in `C:\Users\YourUsername\Documents\CopilotKeyToVSCode`, the line should look like this:
+
+```vbscript
+WshShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File ""C:\Users\YourUsername\Documents\CopilotKeyToVSCode\CopilotToVSCode.ps1""", 0, False
+```
+
+Replace `YourUsername` with your Windows username and adjust the path to match the folder where you saved the script.
+
+Save the file after making the changes.
+
+**Important:** If you move the project to another folder, you must update the path in `lanzador.vbs` again.
+
 
 ### 3. Test the script
 
@@ -111,7 +135,31 @@ Los archivos necesarios son:
 - `CopilotToVSCode.ps1`
 - `lanzador.vbs` (el lanzador VBS)
 
-Asegúrate de que ambos archivos estén en la misma carpeta y de que el lanzador apunte a la ubicación correcta del script de PowerShell.
+
+#### Configurar el lanzador VBS
+
+Antes de ejecutar el lanzador, debes actualizar la ruta del script de PowerShell.
+
+1. Haz clic derecho en `lanzador.vbs` y selecciona **Editar**.
+2. Busca la siguiente línea:
+
+   ```vbscript
+   WshShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File ""The path of your CopilotToVSCode.ps1""", 0, False
+   ```
+
+3. Sustituye `The path of your CopilotToVSCode.ps1` por la ruta completa de tu archivo `CopilotToVSCode.ps1`.
+
+Por ejemplo, si has guardado el proyecto en `C:\Users\TuUsuario\Documents\CopilotKeyToVSCode`, la línea debería quedar así:
+
+```vbscript
+WshShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File ""C:\Users\TuUsuario\Documents\CopilotKeyToVSCode\CopilotToVSCode.ps1""", 0, False
+```
+
+Sustituye `TuUsuario` por tu nombre de usuario de Windows y adapta la ruta a la carpeta donde hayas guardado el script.
+
+Guarda el archivo después de realizar los cambios.
+
+**Importante:** Si mueves el proyecto a otra carpeta, tendrás que actualizar nuevamente la ruta en `lanzador.vbs`.
 
 ### 3. Probar el script
 
