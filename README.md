@@ -1,0 +1,164 @@
+# Copilot Key to VS Code
+
+A small PowerShell script that allows you to use the Windows Copilot key to open Visual Studio Code instead of Microsoft Copilot.
+
+The project includes a VBS launcher to run the script in the background and allow it to start automatically when you sign in to Windows.
+
+## Requirements
+
+- Windows 10 or 11.
+- Visual Studio Code installed.
+- PowerShell and Windows Script Host, both included with Windows.
+
+## Installation
+
+### 1. Install Visual Studio Code
+
+Download and install Visual Studio Code from its official website:
+
+[https://code.visualstudio.com/](https://code.visualstudio.com/)
+
+Install it normally using the official Windows installer.
+
+### 2. Download the project
+
+Download or clone this repository and place the files in a folder of your choice.
+
+The required files are:
+
+- `CopilotToVSCode.ps1`
+- `lanzador.vbs` // this is how we say launcher in spanish
+
+Make sure both files are in the same folder and that the launcher points to the correct location of the PowerShell script.
+
+### 3. Test the script
+
+Run `lanzador.vbs`.
+
+The script will start in the background. Press the Copilot key to open Visual Studio Code.
+
+If you want the script to run automatically every time you sign in to Windows, continue to the next step.
+
+## Automatically start with Windows
+
+1. Press `Win + R` to open the Run dialog.
+2. Type `shell:startup` and press Enter.
+3. The Windows Startup folder will open.
+4. Copy `lanzador.vbs` into that folder.
+
+From your next sign-in onward, the launcher will automatically run the PowerShell script in the background.
+
+To disable automatic startup, remove `lanzador.vbs` from the Startup folder.
+
+## Stopping the script
+
+To stop the script while it is running, open Windows Task Manager and terminate the corresponding PowerShell process.
+
+You can also sign out or restart Windows.
+
+## Privacy and security
+
+This project runs locally on the user's computer.
+
+- It does not make network requests or send information to external servers.
+- It does not collect or store keyboard input.
+- It only intercepts the keyboard events necessary to detect the Copilot key.
+- It does not modify the Windows Registry or install additional services.
+- The VBS launcher runs PowerShell in the background and enables automatic startup through the Windows Startup folder.
+
+The launcher uses `-ExecutionPolicy Bypass` to prevent PowerShell's execution policy from blocking the script. This does not disable all Windows security protections.
+
+It is recommended to review the source code before running it.
+
+## License
+
+This project is provided as-is, without warranties. Use it at your own risk.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                                                                          ESPAÑOL
+
+Copilot Key to VS Code
+
+Un pequeño script de PowerShell que permite utilizar la tecla Copilot de Windows para abrir Visual Studio Code en lugar de Microsoft Copilot.
+
+El proyecto incluye un lanzador VBS para ejecutar el script en segundo plano y permitir que funcione automáticamente al iniciar sesión en Windows.
+
+Requisitos
+
+Windows 10 u 11.
+
+Visual Studio Code instalado.
+
+PowerShell y Windows Script Host, incluidos en Windows.
+
+Instalación
+
+1. Instalar Visual Studio Code
+
+Descarga e instala Visual Studio Code desde su página oficial:
+
+https://code.visualstudio.com/
+
+Instálalo de la forma habitual, utilizando el instalador oficial para Windows.
+
+2. Descargar el proyecto
+
+Descarga o clona este repositorio y coloca los archivos en una carpeta de tu elección.
+
+Los archivos necesarios son:
+
+CopilotToVSCode.ps1
+
+lanzador.vbs
+
+Asegúrate de que ambos archivos estén en la misma carpeta y de que el lanzador apunte a la ubicación correcta del script de PowerShell.
+
+3. Probar el script
+
+Ejecuta lanzador.vbs.
+
+El script se iniciará en segundo plano. Pulsa la tecla Copilot para abrir Visual Studio Code.
+
+Si quieres que el script funcione automáticamente cada vez que inicies sesión en Windows, continúa con el siguiente paso.
+
+Inicio automático con Windows
+
+Pulsa Win + R para abrir la ventana Ejecutar.
+
+Escribe shell:startup y pulsa Enter.
+
+Se abrirá la carpeta de inicio de Windows.
+
+Copia lanzador.vbs en esa carpeta.
+
+A partir del siguiente inicio de sesión, el lanzador ejecutará automáticamente el script de PowerShell en segundo plano.
+
+Para desactivar el inicio automático, elimina lanzador.vbs de la carpeta de inicio.
+
+Detener el script
+
+Para detener el script mientras está funcionando, abre el Administrador de tareas de Windows y finaliza el proceso de PowerShell correspondiente.
+
+También puedes cerrar la sesión o reiniciar Windows.
+
+Privacidad y seguridad
+
+Este proyecto funciona localmente en el equipo del usuario.
+
+No realiza solicitudes de red ni envía información a servidores externos.
+
+No recopila ni almacena las pulsaciones del teclado.
+
+Solo intercepta los eventos de teclado necesarios para detectar la tecla Copilot.
+
+No modifica el registro de Windows ni instala servicios adicionales.
+
+El lanzador VBS ejecuta PowerShell en segundo plano y permite el inicio automático mediante la carpeta de inicio de Windows.
+
+El lanzador utiliza -ExecutionPolicy Bypass para evitar que la política de ejecución de PowerShell bloquee el script. Esto no desactiva todas las protecciones de Windows.
+
+Se recomienda revisar el código fuente antes de ejecutarlo.
+
+Licencia
+
+Este proyecto se distribuye tal cual, sin garantías. Úsalo bajo tu propia responsabilidad.
