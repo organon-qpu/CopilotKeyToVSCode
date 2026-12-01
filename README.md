@@ -233,7 +233,7 @@ O projeto inclui um lançador VBS para executar o script em segundo plano e perm
 
 ### 1. Instalar o Visual Studio Code
 
-Descarrega e instala o Visual Studio Code desde a sua página oficial:
+Descarrega e instala o Visual Studio Code dende a sua página oficial:
 
 [https://code.visualstudio.com/](https://code.visualstudio.com/)
 
@@ -268,7 +268,7 @@ Por exemplo, se guardache o projeto em `C:\Users\TeuUsuario\Documents\CopilotKey
 WshShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File ""C:\Users\TeuUsuario\Documents\CopilotKeyToVSCode\CopilotToVSCode.ps1""", 0, False
 ```
 
-Substitui `TeuUsuario` polo teu nome de utilizador do Windows e adapta a rota ao cartafol onde guardache o script.
+Substitui `TeuUsuario` polo teu nome de utilizador do Windows e adapta a rota ao cartafol onde gardache o script.
 
 Guarda o ficheiro depois de realizar as alterações.
 
