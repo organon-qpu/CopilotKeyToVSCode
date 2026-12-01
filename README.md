@@ -262,7 +262,7 @@ Antes de executar o lançador, deves atualizar a rota do script de PowerShell.
 
 3. Substitui `The path of your CopilotToVSCode.ps1` pola rota completa do teu ficheiro `CopilotToVSCode.ps1`.
 
-Por exemplo, se guardache o projeto em `C:\Users\TeuUsuario\Documents\CopilotKeyToVSCode`, a linha deveria ficar assim:
+Por exemplo, se guarda-che o projeto em `C:\Users\TeuUsuario\Documents\CopilotKeyToVSCode`, a linha deveria ficar assim:
 
 ```vbscript
 WshShell.Run "powershell.exe -WindowStyle Hidden -ExecutionPolicy Bypass -File ""C:\Users\TeuUsuario\Documents\CopilotKeyToVSCode\CopilotToVSCode.ps1""", 0, False
@@ -278,7 +278,7 @@ Guarda o ficheiro depois de realizar as alterações.
 
 Executa `lanzador.vbs`.
 
-O script iniciar-se-á em segundo plano. Prime a tecla Copilot para abrir o Visual Studio Code.
+O script iniciará-se- em segundo plano. Prime a tecla Copilot para abrir o Visual Studio Code.
 
 Se queres que o script funcione automaticamente cada vez que iniciares sessom no Windows, continua com o seguinte passo.
 
