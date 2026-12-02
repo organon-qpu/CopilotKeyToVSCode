@@ -1,5 +1,4 @@
 @echo off
-chcp 65001 > nul
 setlocal
 title Copilot Key to VS Code
 cd /d "%~dp0"
@@ -17,13 +16,13 @@ echo ============================================
 echo    Copilot Key to VS Code
 echo ============================================
 echo.
-echo Select language / Elige idioma / Escolhe idioma:
+echo Select language / Elige idioma / Escolle idioma:
 echo   1. English
-echo   2. Español
+echo   2. Espanol
 echo   3. Galego
 echo.
 set "lng="
-set /p "lng=Choice / Opción / Opçom: "
+set /p "lng=Choice / Opcion / Opcion: "
 if "%lng%"=="2" goto lang-es
 if "%lng%"=="3" goto lang-gl
 
@@ -48,18 +47,18 @@ goto menu
 
 :lang-es
 set "M_TITLE=MENU PRINCIPAL"
-set "M_TEST=1. Probar ahora (sesión temporal, ventana visible)"
+set "M_TEST=1. Probar ahora (sesion temporal, ventana visible)"
 set "M_INST=2. Instalar para siempre (inicio con Windows)"
 set "M_REST=3. Restaurar Copilot (detener el remapeo y desinstalar)"
 set "M_EXIT=4. Salir"
-set "M_CHOOSE=Elige una opción:"
-set "M_ACTIVE=El remapeo ya está en ejecución."
-set "M_LAUNCH=Iniciando sesión de prueba. Se abrirá una ventana de PowerShell; ciérrala para detener el remapeo."
-set "M_TESTOK=Sesión de prueba iniciada. Pulsa la tecla Copilot para abrir VS Code."
+set "M_CHOOSE=Elige una opcion:"
+set "M_ACTIVE=El remapeo ya esta en ejecucion."
+set "M_LAUNCH=Iniciando sesion de prueba. Se abrira una ventana de PowerShell; cierrala para detener el remapeo."
+set "M_TESTOK=Sesion de prueba iniciada. Pulsa la tecla Copilot para abrir VS Code."
 set "M_CREATING=Creando el acceso directo de inicio..."
 set "M_SHORTCUT_OK=Acceso directo de inicio creado."
 set "M_STARTING=Iniciando el remapeo en segundo plano..."
-set "M_INSTOK=Instalado. El remapeo se iniciará automaticamente con Windows."
+set "M_INSTOK=Instalado. El remapeo se iniciara automaticamente con Windows."
 set "M_STOPPING=Deteniendo el remapeo y eliminando el acceso directo de inicio..."
 set "M_RESTORED=Listo. Copilot vuelve a funcionar con normalidad."
 set "M_PRESS=Pulsa cualquier tecla para volver al menu..."
@@ -67,21 +66,21 @@ goto menu
 
 :lang-gl
 set "M_TITLE=MENU PRINCIPAL"
-set "M_TEST=1. Probar agora (sessom temporal, janela vissível)"
-set "M_INST=2. Instalar para sempre (início com Windows)"
-set "M_REST=3. Restaurar Copilot (deter o remapeio e desinstalar)"
+set "M_TEST=1. Probar agora (sesion temporal, xanela visibel)"
+set "M_INST=2. Instalar para sempre (inicio con Windows)"
+set "M_REST=3. Restaurar Copilot (deter o remapeo e desinstalar)"
 set "M_EXIT=4. Sair"
-set "M_CHOOSE=Escolhe uma opçom:"
-set "M_ACTIVE=O remapeio já está em execuçom."
-set "M_LAUNCH=Iniciando sessom de prova. Abrira-se uma janela de PowerShell; pecha-a para deter o remapeio."
-set "M_TESTOK=Sessom de prova iniciada. Prime a tecla Copilot para abrir VS Code."
-set "M_CREATING=Criando o acesso direito de início..."
-set "M_SHORTCUT_OK=Acesso direito de início criado."
-set "M_STARTING=Iniciando o remapeio em segundo plano..."
-set "M_INSTOK=Instalado. O remapeio iniciará-se automaticamente com Windows."
-set "M_STOPPING=Detendo o remapeio e eliminando o acesso direito de início..."
-set "M_RESTORED=Feito. Copilot volve funcionar com normalidade."
-set "M_PRESS=Prime qualquer tecla para volver ao menu..."
+set "M_CHOOSE=Escolle unha opcion:"
+set "M_ACTIVE=O remapeo xa esta en execucion."
+set "M_LAUNCH=Iniciando sesion de proba. Abrirase unha xanela de PowerShell; pechaa para deter o remapeo."
+set "M_TESTOK=Sesion de proba iniciada. Prime a tecla Copilot para abrir VS Code."
+set "M_CREATING=Creando o acceso directo de inicio..."
+set "M_SHORTCUT_OK=Acceso directo de inicio creado."
+set "M_STARTING=Iniciando o remapeo en segundo plano..."
+set "M_INSTOK=Instalado. O remapeo iniciarse-a automaticamente con Windows."
+set "M_STOPPING=Detendo o remapeo e eliminando o acceso directo de inicio..."
+set "M_RESTORED=Feito. Copilot volve funcionar con normalidade."
+set "M_PRESS=Prime calquera tecla para volver ao menu..."
 goto menu
 
 rem ---------------------------------------------------------------------------
