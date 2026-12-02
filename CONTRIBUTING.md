@@ -10,8 +10,9 @@ Thanks for your interest in this project. It is intentionally small, so contribu
 ## Before opening a pull request
 
 1. Test on a real Windows 10/11 machine (the keyboard hook cannot be tested in CI).
-2. If you change user-facing text, update all three READMEs (`README.md`, `README.es.md`, `README.gl.md`).
-3. Document user-visible changes in `CHANGELOG.md`.
+2. Keep `Installer.bat` free of non-ASCII characters and `chcp` tricks — it must render correctly on every codepage.
+3. If you change user-facing text, update all three READMEs (`README.md`, `README.es.md`, `README.gl.md`).
+4. Document user-visible changes in `CHANGELOG.md`.
 
 ## Code style
 
