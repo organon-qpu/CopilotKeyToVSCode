@@ -113,8 +113,8 @@ public class CopilotToVSCode {
 
     public static void Start() {
         hook = SetWindowsHookEx(13, callback, GetModuleHandle(Process.GetCurrentProcess().MainModule.ModuleName), 0);
-        Console.WriteLine("Hook active: press the Copilot key to open VS Code.");
-        Console.WriteLine("Stop the script by ending this PowerShell process.");
+        Console.WriteLine("Hook active: press the Copilot key to open VS Code./Gancho activo: pulsa la tecla Copilot/Gancho ativo: preme a tecla Copilot");
+        Console.WriteLine("Stop the script by ending this PowerShell process./Cierra el script para acabar con el proceso/Fecha o script para acabar o processo");
 
         MSG msg;
         while (GetMessage(out msg, IntPtr.Zero, 0, 0) > 0) { }
