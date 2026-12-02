@@ -1,0 +1,9 @@
+# Windows artifacts
+*.lnk
+Thumbs.db
+Desktop.ini
+
+# Editor / OS
+.vscode/
+.idea/
+*.swp
