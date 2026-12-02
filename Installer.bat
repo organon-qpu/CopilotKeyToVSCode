@@ -16,13 +16,13 @@ echo ============================================
 echo    Copilot Key to VS Code
 echo ============================================
 echo.
-echo Select language / Elige idioma / Escolle idioma:
+echo Select language / Elige idioma / Escolhe idioma:
 echo   1. English
 echo   2. Espanol
 echo   3. Galego
 echo.
 set "lng="
-set /p "lng=Choice / Opcion / Opcion: "
+set /p "lng=Choice / Opcion / Opcom: "
 if "%lng%"=="2" goto lang-es
 if "%lng%"=="3" goto lang-gl
 
@@ -66,21 +66,21 @@ goto menu
 
 :lang-gl
 set "M_TITLE=MENU PRINCIPAL"
-set "M_TEST=1. Probar agora (sesion temporal, xanela visibel)"
-set "M_INST=2. Instalar para sempre (inicio con Windows)"
-set "M_REST=3. Restaurar Copilot (deter o remapeo e desinstalar)"
+set "M_TEST=1. Provar agora (sessom temporal, janela visivel)"
+set "M_INST=2. Instalar para sempre (inicio com Windows)"
+set "M_REST=3. Restaurar Copilot (deter o remapeio e desinstalar)"
 set "M_EXIT=4. Sair"
-set "M_CHOOSE=Escolle unha opcion:"
-set "M_ACTIVE=O remapeo xa esta en execucion."
-set "M_LAUNCH=Iniciando sesion de proba. Abrirase unha xanela de PowerShell; pechaa para deter o remapeo."
-set "M_TESTOK=Sesion de proba iniciada. Prime a tecla Copilot para abrir VS Code."
-set "M_CREATING=Creando o acceso directo de inicio..."
-set "M_SHORTCUT_OK=Acceso directo de inicio creado."
-set "M_STARTING=Iniciando o remapeo en segundo plano..."
-set "M_INSTOK=Instalado. O remapeo iniciarse-a automaticamente con Windows."
-set "M_STOPPING=Detendo o remapeo e eliminando o acceso directo de inicio..."
-set "M_RESTORED=Feito. Copilot volve funcionar con normalidade."
-set "M_PRESS=Prime calquera tecla para volver ao menu..."
+set "M_CHOOSE=Escolhe uma opcom:"
+set "M_ACTIVE=O remapeio ja esta em execucom."
+set "M_LAUNCH=Iniciando sessom de prova. Abrira-se uma janela de PowerShell; pecha-a para deter o remapeio."
+set "M_TESTOK=Sessom de prova iniciada. Prime a tecla Copilot para abrir VS Code."
+set "M_CREATING=Criadno o acesso direito de inicio..."
+set "M_SHORTCUT_OK=Acesso direito de inicio criado."
+set "M_STARTING=Iniciando o remapeio em segundo plano..."
+set "M_INSTOK=Instalado. O remapeio iniciara-se automaticamente com Windows."
+set "M_STOPPING=Detendo o remapeio e eliminando o acesso direito de inicio..."
+set "M_RESTORED=Feito. Copilot volve funcionar com normalidade."
+set "M_PRESS=Prime qualquer tecla para volver ao menu..."
 goto menu
 
 rem ---------------------------------------------------------------------------
